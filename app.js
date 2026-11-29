@@ -3,6 +3,24 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'ep-weekend-sun-20261129',
+            number: 'WEEKEND RECAP',
+            date: 'November 29, 2026',
+            title: 'Sunday AI Catchup: AI Materials Discovery & Millions of New Crystals',
+            subtitle: 'Veda and Rami explore how AI models and autonomous robotic labs are predicting and synthesizing millions of stable new crystal structures to revolutionize batteries, solar panels, and microchips.',
+            duration: '09:43',
+            durationSeconds: 583,
+            audioUrl: 'audio/ep-weekend-sun-20261129.mp3',
+            tags: ['Weekend Recap', 'Veda & Rami', 'Sunday Recap'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'Happy Sunday! Welcome to the Future Human Daily Weekend Recap hosted by Veda and Rami.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Veda and Rami explore how AI models and autonomous robotic labs are predicting and synthesizing millions of stable new crystal structures to revolutionize batteries, solar panels, and microchips.</p>
+            `
+        },
+        {
             id: 'ep-weekend-sat-20261128',
             number: 'WEEKEND RECAP',
             date: 'November 28, 2026',

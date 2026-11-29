@@ -25,6 +25,25 @@
     
     <atom:link href="https://vipvan-ai.github.io/podcasts/rss.xml" rel="self" type="application/rss+xml" />
 
+    <!-- WEEKEND RECAP: SUNDAY -->
+    <item>
+      <title>Sunday AI Catchup: AI Materials Discovery &amp; Millions of New Crystals</title>
+      <itunes:title>Sunday AI Catchup: AI Materials Discovery &amp; Millions of New Crystals</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:author>Veda &amp; Rami</itunes:author>
+      <itunes:summary>Veda and Rami explore how AI models and autonomous robotic labs are predicting and synthesizing millions of stable new crystal structures to revolutionize batteries, solar panels, and microchips.</itunes:summary>
+      <description><![CDATA[
+        <p>Welcome to the Future Human Daily Weekend Recap hosted by Veda and Rami!</p>
+        <p>Veda and Rami explore how AI models and autonomous robotic labs are predicting and synthesizing millions of stable new crystal structures to revolutionize batteries, solar panels, and microchips.</p>
+      ]]></description>
+      <enclosure url="https://vipvan-ai.github.io/podcasts/audio/ep-weekend-sun-20261129.mp3" length="4807248" type="audio/mpeg" />
+      <guid isPermaLink="false">future-human-daily-weekend-sun-20261129</guid>
+      <pubDate>Sun, 29 Nov 2026 07:22:55 +0000</pubDate>
+      <itunes:duration>09:43</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+
     <!-- WEEKEND RECAP: SATURDAY -->
     <item>
       <title>Saturday Weekend Recap: Optical Atomic Clocks and Brain Washing Sleep</title>
@@ -135,25 +154,6 @@
       <guid isPermaLink="false">future-human-daily-20261123</guid>
       <pubDate>Mon, 23 Nov 2026 07:19:32 +0000</pubDate>
       <itunes:duration>09:15</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-
-
-    <!-- WEEKEND RECAP: SUNDAY -->
-    <item>
-      <title>Sunday AI Catchup: AI Video, Deepfake Detection &amp; Invisible Watermarks</title>
-      <itunes:title>Sunday AI Catchup: AI Video, Deepfake Detection &amp; Invisible Watermarks</itunes:title>
-      <itunes:episodeType>bonus</itunes:episodeType>
-      <itunes:author>Veda &amp; Rami</itunes:author>
-      <itunes:summary>Veda and Rami explore the ongoing arms race between ultra-realistic AI video generation and the invisible watermarks and content credentials designed to keep visual truth intact.</itunes:summary>
-      <description><![CDATA[
-        <p>Welcome to the Future Human Daily Weekend Recap hosted by Veda and Rami!</p>
-        <p>Veda and Rami explore the ongoing arms race between ultra-realistic AI video generation and the invisible watermarks and content credentials designed to keep visual truth intact.</p>
-      ]]></description>
-      <enclosure url="https://vipvan-ai.github.io/podcasts/audio/ep-weekend-sun-20261122.mp3" length="4744008" type="audio/mpeg" />
-      <guid isPermaLink="false">future-human-daily-weekend-sun-20261122</guid>
-      <pubDate>Sun, 22 Nov 2026 07:05:25 +0000</pubDate>
-      <itunes:duration>09:30</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
 
