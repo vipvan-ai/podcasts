@@ -25,6 +25,25 @@
     
     <atom:link href="https://vipvan-ai.github.io/podcasts/rss.xml" rel="self" type="application/rss+xml" />
 
+<!-- FUTURE HUMAN DAILY: 20261130 -->
+    <item>
+      <title>Thermal Batteries &amp; Storing Electricity as Red-Hot Heat</title>
+      <itunes:title>Thermal Batteries &amp; Storing Electricity as Red-Hot Heat</itunes:title>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Alex Mercer &amp; Dr. Elena Vance</itunes:author>
+      <itunes:summary>Alex and Dr. Elena Vance explore how thermal batteries convert cheap solar power into fifteen-hundred-degree heat stored inside brick and graphite, offering heavy industry a pathway to zero-carbon manufacturing.</itunes:summary>
+      <description><![CDATA[
+        <p>Alex and Dr. Elena Vance explore how thermal batteries convert cheap solar power into fifteen-hundred-degree heat stored inside brick and graphite, offering heavy industry a pathway to zero-carbon manufacturing.</p>
+      ]]></description>
+      <enclosure url="https://vipvan-ai.github.io/podcasts/audio/future_human_20261130.mp3" length="4443816" type="audio/mpeg" />
+      <guid isPermaLink="false">future-human-daily-20261130</guid>
+      <pubDate>Mon, 30 Nov 2026 07:10:49 +0000</pubDate>
+      <itunes:duration>08:44</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+
     <!-- WEEKEND RECAP: SUNDAY -->
     <item>
       <title>Sunday AI Catchup: AI Materials Discovery &amp; Millions of New Crystals</title>
