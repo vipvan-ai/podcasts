@@ -3,6 +3,25 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'fhd-20261201',
+            number: 'DECEMBER 01, 2026',
+            date: 'December 01, 2026',
+            title: '3D Bioprinting & Lab-Grown Transplant Tissue',
+            subtitle: 'Alex Mercer and Dr. Elena Vance explore how 3D bioprinting is moving from simple cartilage and skin grafts toward fully vascularized, functional transplant organs.',
+            duration: '10:38',
+            durationSeconds: 638,
+            audioUrl: 'audio/future_human_20261201.mp3',
+            tags: ['Future Human Daily', 'Alex & Elena', 'Bio-Computing', 'Emerging Tech'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'I am your host Alex Mercer with Dr. Elena Vance, and today is December 01, 2026, and you\'re listening to Future Human Daily.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Alex Mercer and Dr. Elena Vance explore how 3D bioprinting is moving from simple cartilage and skin grafts toward fully vascularized, functional transplant organs.</p>
+            `
+        },
+
+        {
             id: 'fhd-20261130',
             number: 'NOVEMBER 30, 2026',
             date: 'November 30, 2026',

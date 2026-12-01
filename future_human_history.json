@@ -547,5 +547,14 @@
     "summary": "Alex and Dr. Elena Vance explore how thermal batteries convert cheap solar power into fifteen-hundred-degree heat stored inside brick and graphite, offering heavy industry a pathway to zero-carbon manufacturing.",
     "source": "generated",
     "recorded_at": "2026-11-30T07:07:59"
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "weekday",
+    "topic_id": "bioprinted-organs",
+    "title": "3D Bioprinting & Lab-Grown Transplant Tissue",
+    "summary": "Alex Mercer and Dr. Elena Vance explore how 3D bioprinting is moving from simple cartilage and skin grafts toward fully vascularized, functional transplant organs.",
+    "source": "generated",
+    "recorded_at": "2026-12-01T07:19:25"
   }
 ]
