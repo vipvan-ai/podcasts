@@ -3,6 +3,25 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'fhd-20261202',
+            number: 'DECEMBER 02, 2026',
+            date: 'December 02, 2026',
+            title: 'Planetary Defense & Nudging Asteroids Off Course',
+            subtitle: 'Alex and Dr. Elena Vance explore how humanity protects Earth from hazardous asteroids using kinetic impactors, gravity tractors, and next-generation space telescopes.',
+            duration: '08:46',
+            durationSeconds: 526,
+            audioUrl: 'audio/future_human_20261202.mp3',
+            tags: ['Future Human Daily', 'Alex & Elena', 'Bio-Computing', 'Emerging Tech'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'I am your host Alex Mercer with Dr. Elena Vance, and today is December 02, 2026, and you\'re listening to Future Human Daily.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Alex and Dr. Elena Vance explore how humanity protects Earth from hazardous asteroids using kinetic impactors, gravity tractors, and next-generation space telescopes.</p>
+            `
+        },
+
+        {
             id: 'fhd-20261201',
             number: 'DECEMBER 01, 2026',
             date: 'December 01, 2026',
