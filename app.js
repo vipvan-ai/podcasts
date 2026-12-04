@@ -3,6 +3,25 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'fhd-20261204',
+            number: 'DECEMBER 04, 2026',
+            date: 'December 04, 2026',
+            title: 'Vertical Farming & LED Light Recipes for Crops',
+            subtitle: 'Alex Mercer and Dr. Elena Vance explore how indoor stacked towers and customized LED light spectrums enable vertical farms to grow fresh produce year-round using ninety-five percent less water.',
+            duration: '10:06',
+            durationSeconds: 606,
+            audioUrl: 'audio/future_human_20261204.mp3',
+            tags: ['Future Human Daily', 'Alex & Elena', 'Bio-Computing', 'Emerging Tech'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'I am your host Alex Mercer with Dr. Elena Vance, and today is December 04, 2026, and you\'re listening to Future Human Daily.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Alex Mercer and Dr. Elena Vance explore how indoor stacked towers and customized LED light spectrums enable vertical farms to grow fresh produce year-round using ninety-five percent less water.</p>
+            `
+        },
+
+        {
             id: 'fhd-20261202',
             number: 'DECEMBER 02, 2026',
             date: 'December 02, 2026',
