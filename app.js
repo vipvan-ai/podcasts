@@ -3,6 +3,24 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'ep-weekend-sat-20261205',
+            number: 'WEEKEND RECAP',
+            date: 'December 05, 2026',
+            title: 'Saturday Weekend Recap: Thermal Batteries and 3D Bioprinting',
+            subtitle: 'Veda and Rami recap a week of breakthroughs covering industrial thermal batteries, vascularized 3D bioprinting, planetary defense against asteroids, and light-recipe vertical farming.',
+            duration: '09:26',
+            durationSeconds: 566,
+            audioUrl: 'audio/ep-weekend-sat-20261205.mp3',
+            tags: ['Weekend Recap', 'Veda & Rami', 'Saturday Recap'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'Happy Saturday! Welcome to the Future Human Daily Weekend Recap hosted by Veda and Rami.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Veda and Rami recap a week of breakthroughs covering industrial thermal batteries, vascularized 3D bioprinting, planetary defense against asteroids, and light-recipe vertical farming.</p>
+            `
+        },
+        {
             id: 'fhd-20261204',
             number: 'DECEMBER 04, 2026',
             date: 'December 04, 2026',
