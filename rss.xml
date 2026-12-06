@@ -25,6 +25,25 @@
     
     <atom:link href="https://vipvan-ai.github.io/podcasts/rss.xml" rel="self" type="application/rss+xml" />
 
+    <!-- WEEKEND RECAP: SUNDAY -->
+    <item>
+      <title>Sunday AI Catchup: Self-Driving Science Labs &amp; AI That Runs Experiments</title>
+      <itunes:title>Sunday AI Catchup: Self-Driving Science Labs &amp; AI That Runs Experiments</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:author>Veda &amp; Rami</itunes:author>
+      <itunes:summary>Veda and Rami explore closed-loop self-driving laboratories where artificial intelligence designs experiments, robotic arms run them overnight, and real-time results feed straight back into the next hypothesis.</itunes:summary>
+      <description><![CDATA[
+        <p>Welcome to the Future Human Daily Weekend Recap hosted by Veda and Rami!</p>
+        <p>Veda and Rami explore closed-loop self-driving laboratories where artificial intelligence designs experiments, robotic arms run them overnight, and real-time results feed straight back into the next hypothesis.</p>
+      ]]></description>
+      <enclosure url="https://vipvan-ai.github.io/podcasts/audio/ep-weekend-sun-20261206.mp3" length="4614312" type="audio/mpeg" />
+      <guid isPermaLink="false">future-human-daily-weekend-sun-20261206</guid>
+      <pubDate>Sun, 06 Dec 2026 07:04:41 +0000</pubDate>
+      <itunes:duration>09:17</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+
     <!-- WEEKEND RECAP: SATURDAY -->
     <item>
       <title>Saturday Weekend Recap: Thermal Batteries and 3D Bioprinting</title>
@@ -116,25 +135,6 @@
       <guid isPermaLink="false">future-human-daily-20261130</guid>
       <pubDate>Mon, 30 Nov 2026 07:10:49 +0000</pubDate>
       <itunes:duration>08:44</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-
-
-    <!-- WEEKEND RECAP: SUNDAY -->
-    <item>
-      <title>Sunday AI Catchup: AI Materials Discovery &amp; Millions of New Crystals</title>
-      <itunes:title>Sunday AI Catchup: AI Materials Discovery &amp; Millions of New Crystals</itunes:title>
-      <itunes:episodeType>bonus</itunes:episodeType>
-      <itunes:author>Veda &amp; Rami</itunes:author>
-      <itunes:summary>Veda and Rami explore how AI models and autonomous robotic labs are predicting and synthesizing millions of stable new crystal structures to revolutionize batteries, solar panels, and microchips.</itunes:summary>
-      <description><![CDATA[
-        <p>Welcome to the Future Human Daily Weekend Recap hosted by Veda and Rami!</p>
-        <p>Veda and Rami explore how AI models and autonomous robotic labs are predicting and synthesizing millions of stable new crystal structures to revolutionize batteries, solar panels, and microchips.</p>
-      ]]></description>
-      <enclosure url="https://vipvan-ai.github.io/podcasts/audio/ep-weekend-sun-20261129.mp3" length="4807248" type="audio/mpeg" />
-      <guid isPermaLink="false">future-human-daily-weekend-sun-20261129</guid>
-      <pubDate>Sun, 29 Nov 2026 07:22:55 +0000</pubDate>
-      <itunes:duration>09:43</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
 

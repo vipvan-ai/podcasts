@@ -3,6 +3,24 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'ep-weekend-sun-20261206',
+            number: 'WEEKEND RECAP',
+            date: 'December 06, 2026',
+            title: 'Sunday AI Catchup: Self-Driving Science Labs & AI That Runs Experiments',
+            subtitle: 'Veda and Rami explore closed-loop self-driving laboratories where artificial intelligence designs experiments, robotic arms run them overnight, and real-time results feed straight back into the next hypothesis.',
+            duration: '09:17',
+            durationSeconds: 557,
+            audioUrl: 'audio/ep-weekend-sun-20261206.mp3',
+            tags: ['Weekend Recap', 'Veda & Rami', 'Sunday Recap'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'Happy Sunday! Welcome to the Future Human Daily Weekend Recap hosted by Veda and Rami.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Veda and Rami explore closed-loop self-driving laboratories where artificial intelligence designs experiments, robotic arms run them overnight, and real-time results feed straight back into the next hypothesis.</p>
+            `
+        },
+        {
             id: 'ep-weekend-sat-20261205',
             number: 'WEEKEND RECAP',
             date: 'December 05, 2026',
