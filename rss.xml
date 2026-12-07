@@ -25,6 +25,25 @@
     
     <atom:link href="https://vipvan-ai.github.io/podcasts/rss.xml" rel="self" type="application/rss+xml" />
 
+<!-- FUTURE HUMAN DAILY: 20261207 -->
+    <item>
+      <title>Mass Timber Skyscrapers &amp; the Return of Wooden Cities</title>
+      <itunes:title>Mass Timber Skyscrapers &amp; the Return of Wooden Cities</itunes:title>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Alex Mercer &amp; Dr. Elena Vance</itunes:author>
+      <itunes:summary>Alex Mercer and Dr. Elena Vance explore how engineered cross-laminated timber is transforming urban skylines, locking away carbon, and creating fire-resistant, earthquake-friendly wooden skyscrapers.</itunes:summary>
+      <description><![CDATA[
+        <p>Alex Mercer and Dr. Elena Vance explore how engineered cross-laminated timber is transforming urban skylines, locking away carbon, and creating fire-resistant, earthquake-friendly wooden skyscrapers.</p>
+      ]]></description>
+      <enclosure url="https://vipvan-ai.github.io/podcasts/audio/future_human_20261207.mp3" length="4876872" type="audio/mpeg" />
+      <guid isPermaLink="false">future-human-daily-20261207</guid>
+      <pubDate>Mon, 07 Dec 2026 07:04:00 +0000</pubDate>
+      <itunes:duration>09:30</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+
     <!-- WEEKEND RECAP: SUNDAY -->
     <item>
       <title>Sunday AI Catchup: Self-Driving Science Labs &amp; AI That Runs Experiments</title>

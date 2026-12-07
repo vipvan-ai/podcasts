@@ -3,6 +3,25 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'fhd-20261207',
+            number: 'DECEMBER 07, 2026',
+            date: 'December 07, 2026',
+            title: 'Mass Timber Skyscrapers & the Return of Wooden Cities',
+            subtitle: 'Alex Mercer and Dr. Elena Vance explore how engineered cross-laminated timber is transforming urban skylines, locking away carbon, and creating fire-resistant, earthquake-friendly wooden skyscrapers.',
+            duration: '09:30',
+            durationSeconds: 570,
+            audioUrl: 'audio/future_human_20261207.mp3',
+            tags: ['Future Human Daily', 'Alex & Elena', 'Bio-Computing', 'Emerging Tech'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'I am your host Alex Mercer with Dr. Elena Vance, and today is December 07, 2026, and you\'re listening to Future Human Daily.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Alex Mercer and Dr. Elena Vance explore how engineered cross-laminated timber is transforming urban skylines, locking away carbon, and creating fire-resistant, earthquake-friendly wooden skyscrapers.</p>
+            `
+        },
+
+        {
             id: 'ep-weekend-sun-20261206',
             number: 'WEEKEND RECAP',
             date: 'December 06, 2026',
