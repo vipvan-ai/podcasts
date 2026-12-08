@@ -3,6 +3,25 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'fhd-20261208',
+            number: 'DECEMBER 08, 2026',
+            date: 'December 08, 2026',
+            title: 'Haptic Technology & Sending Touch Over the Internet',
+            subtitle: 'Alex and Elena explore the cutting-edge of haptic technology, discussing how ultrasound and vibrotactile systems are bringing the sense of touch to the digital world.',
+            duration: '09:15',
+            durationSeconds: 555,
+            audioUrl: 'audio/future_human_20261208.mp3',
+            tags: ['Future Human Daily', 'Alex & Elena', 'Bio-Computing', 'Emerging Tech'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'I am your host Alex Mercer with Dr. Elena Vance, and today is December 08, 2026, and you\'re listening to Future Human Daily.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Alex and Elena explore the cutting-edge of haptic technology, discussing how ultrasound and vibrotactile systems are bringing the sense of touch to the digital world.</p>
+            `
+        },
+
+        {
             id: 'fhd-20261207',
             number: 'DECEMBER 07, 2026',
             date: 'December 07, 2026',

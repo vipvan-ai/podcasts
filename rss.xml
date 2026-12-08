@@ -25,6 +25,25 @@
     
     <atom:link href="https://vipvan-ai.github.io/podcasts/rss.xml" rel="self" type="application/rss+xml" />
 
+<!-- FUTURE HUMAN DAILY: 20261208 -->
+    <item>
+      <title>Haptic Technology &amp; Sending Touch Over the Internet</title>
+      <itunes:title>Haptic Technology &amp; Sending Touch Over the Internet</itunes:title>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Alex Mercer &amp; Dr. Elena Vance</itunes:author>
+      <itunes:summary>Alex and Elena explore the cutting-edge of haptic technology, discussing how ultrasound and vibrotactile systems are bringing the sense of touch to the digital world.</itunes:summary>
+      <description><![CDATA[
+        <p>Alex and Elena explore the cutting-edge of haptic technology, discussing how ultrasound and vibrotactile systems are bringing the sense of touch to the digital world.</p>
+      ]]></description>
+      <enclosure url="https://vipvan-ai.github.io/podcasts/audio/future_human_20261208.mp3" length="4776672" type="audio/mpeg" />
+      <guid isPermaLink="false">future-human-daily-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 07:10:11 +0000</pubDate>
+      <itunes:duration>09:15</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+
 <!-- FUTURE HUMAN DAILY: 20261207 -->
     <item>
       <title>Mass Timber Skyscrapers &amp; the Return of Wooden Cities</title>
