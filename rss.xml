@@ -25,6 +25,25 @@
     
     <atom:link href="https://vipvan-ai.github.io/podcasts/rss.xml" rel="self" type="application/rss+xml" />
 
+<!-- FUTURE HUMAN DAILY: 20261209 -->
+    <item>
+      <title>Fully Reusable Rockets &amp; the Collapsing Cost of Orbit</title>
+      <itunes:title>Fully Reusable Rockets &amp; the Collapsing Cost of Orbit</itunes:title>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Alex Mercer &amp; Dr. Elena Vance</itunes:author>
+      <itunes:summary>Alex and Elena explore how mid-air booster catches and orbital refueling are driving down launch costs, enabling new frontiers in space science, satellite networks, and zero-gravity manufacturing.</itunes:summary>
+      <description><![CDATA[
+        <p>Alex and Elena explore how mid-air booster catches and orbital refueling are driving down launch costs, enabling new frontiers in space science, satellite networks, and zero-gravity manufacturing.</p>
+      ]]></description>
+      <enclosure url="https://vipvan-ai.github.io/podcasts/audio/future_human_20261209.mp3" length="4582584" type="audio/mpeg" />
+      <guid isPermaLink="false">future-human-daily-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 07:04:05 +0000</pubDate>
+      <itunes:duration>09:02</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+
 <!-- FUTURE HUMAN DAILY: 20261208 -->
     <item>
       <title>Haptic Technology &amp; Sending Touch Over the Internet</title>

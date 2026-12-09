@@ -3,6 +3,25 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'fhd-20261209',
+            number: 'DECEMBER 09, 2026',
+            date: 'December 09, 2026',
+            title: 'Fully Reusable Rockets & the Collapsing Cost of Orbit',
+            subtitle: 'Alex and Elena explore how mid-air booster catches and orbital refueling are driving down launch costs, enabling new frontiers in space science, satellite networks, and zero-gravity manufacturing.',
+            duration: '09:02',
+            durationSeconds: 542,
+            audioUrl: 'audio/future_human_20261209.mp3',
+            tags: ['Future Human Daily', 'Alex & Elena', 'Bio-Computing', 'Emerging Tech'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'I am your host Alex Mercer with Dr. Elena Vance, and today is December 09, 2026, and you\'re listening to Future Human Daily.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Alex and Elena explore how mid-air booster catches and orbital refueling are driving down launch costs, enabling new frontiers in space science, satellite networks, and zero-gravity manufacturing.</p>
+            `
+        },
+
+        {
             id: 'fhd-20261208',
             number: 'DECEMBER 08, 2026',
             date: 'December 08, 2026',
