@@ -3,6 +3,25 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'fhd-20261210',
+            number: 'DECEMBER 10, 2026',
+            date: 'December 10, 2026',
+            title: 'Digital Twins & Simulating Entire Cities',
+            subtitle: 'Alex Mercer and Dr. Elena Vance explore digital twins—real-time software replicas of factories, power grids, and whole cities that let engineers model storms, traffic failures, and blackouts before they ever happen in the physical world.',
+            duration: '10:40',
+            durationSeconds: 640,
+            audioUrl: 'audio/future_human_20261210.mp3',
+            tags: ['Future Human Daily', 'Alex & Elena', 'Bio-Computing', 'Emerging Tech'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'I am your host Alex Mercer with Dr. Elena Vance, and today is December 10, 2026, and you\'re listening to Future Human Daily.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Alex Mercer and Dr. Elena Vance explore digital twins—real-time software replicas of factories, power grids, and whole cities that let engineers model storms, traffic failures, and blackouts before they ever happen in the physical world.</p>
+            `
+        },
+
+        {
             id: 'fhd-20261209',
             number: 'DECEMBER 09, 2026',
             date: 'December 09, 2026',

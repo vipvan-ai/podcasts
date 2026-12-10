@@ -25,6 +25,25 @@
     
     <atom:link href="https://vipvan-ai.github.io/podcasts/rss.xml" rel="self" type="application/rss+xml" />
 
+<!-- FUTURE HUMAN DAILY: 20261210 -->
+    <item>
+      <title>Digital Twins &amp; Simulating Entire Cities</title>
+      <itunes:title>Digital Twins &amp; Simulating Entire Cities</itunes:title>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Alex Mercer &amp; Dr. Elena Vance</itunes:author>
+      <itunes:summary>Alex Mercer and Dr. Elena Vance explore digital twins—real-time software replicas of factories, power grids, and whole cities that let engineers model storms, traffic failures, and blackouts before they ever happen in the physical world.</itunes:summary>
+      <description><![CDATA[
+        <p>Alex Mercer and Dr. Elena Vance explore digital twins—real-time software replicas of factories, power grids, and whole cities that let engineers model storms, traffic failures, and blackouts before they ever happen in the physical world.</p>
+      ]]></description>
+      <enclosure url="https://vipvan-ai.github.io/podcasts/audio/future_human_20261210.mp3" length="5470872" type="audio/mpeg" />
+      <guid isPermaLink="false">future-human-daily-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 07:04:40 +0000</pubDate>
+      <itunes:duration>10:40</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+
 <!-- FUTURE HUMAN DAILY: 20261209 -->
     <item>
       <title>Fully Reusable Rockets &amp; the Collapsing Cost of Orbit</title>

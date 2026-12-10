@@ -619,5 +619,14 @@
     "summary": "Alex and Elena explore how mid-air booster catches and orbital refueling are driving down launch costs, enabling new frontiers in space science, satellite networks, and zero-gravity manufacturing.",
     "source": "generated",
     "recorded_at": "2026-12-09T07:00:58"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "weekday",
+    "topic_id": "digital-twins",
+    "title": "Digital Twins & Simulating Entire Cities",
+    "summary": "Alex Mercer and Dr. Elena Vance explore digital twins—real-time software replicas of factories, power grids, and whole cities that let engineers model storms, traffic failures, and blackouts before they ever happen in the physical world.",
+    "source": "generated",
+    "recorded_at": "2026-12-10T07:01:13"
   }
 ]
