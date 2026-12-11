@@ -628,5 +628,14 @@
     "summary": "Alex Mercer and Dr. Elena Vance explore digital twins—real-time software replicas of factories, power grids, and whole cities that let engineers model storms, traffic failures, and blackouts before they ever happen in the physical world.",
     "source": "generated",
     "recorded_at": "2026-12-10T07:01:13"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "weekday",
+    "topic_id": "gut-microbiome-therapeutics",
+    "title": "Engineered Gut Microbes as Living Medicine",
+    "summary": "Alex and Dr. Elena Vance explore how synthetic biologists are turning probiotic bacteria into intelligent biological micro-factories capable of sensing gut inflammation and producing targeted therapeutics right on the spot.",
+    "source": "generated",
+    "recorded_at": "2026-12-11T07:00:53"
   }
 ]

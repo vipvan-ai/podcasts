@@ -3,6 +3,25 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'fhd-20261211',
+            number: 'DECEMBER 11, 2026',
+            date: 'December 11, 2026',
+            title: 'Engineered Gut Microbes as Living Medicine',
+            subtitle: 'Alex and Dr. Elena Vance explore how synthetic biologists are turning probiotic bacteria into intelligent biological micro-factories capable of sensing gut inflammation and producing targeted therapeutics right on the spot.',
+            duration: '09:15',
+            durationSeconds: 555,
+            audioUrl: 'audio/future_human_20261211.mp3',
+            tags: ['Future Human Daily', 'Alex & Elena', 'Bio-Computing', 'Emerging Tech'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'I am your host Alex Mercer with Dr. Elena Vance, and today is December 11, 2026, and you\'re listening to Future Human Daily.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Alex and Dr. Elena Vance explore how synthetic biologists are turning probiotic bacteria into intelligent biological micro-factories capable of sensing gut inflammation and producing targeted therapeutics right on the spot.</p>
+            `
+        },
+
+        {
             id: 'fhd-20261210',
             number: 'DECEMBER 10, 2026',
             date: 'December 10, 2026',

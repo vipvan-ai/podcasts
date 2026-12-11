@@ -25,6 +25,25 @@
     
     <atom:link href="https://vipvan-ai.github.io/podcasts/rss.xml" rel="self" type="application/rss+xml" />
 
+<!-- FUTURE HUMAN DAILY: 20261211 -->
+    <item>
+      <title>Engineered Gut Microbes as Living Medicine</title>
+      <itunes:title>Engineered Gut Microbes as Living Medicine</itunes:title>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Alex Mercer &amp; Dr. Elena Vance</itunes:author>
+      <itunes:summary>Alex and Dr. Elena Vance explore how synthetic biologists are turning probiotic bacteria into intelligent biological micro-factories capable of sensing gut inflammation and producing targeted therapeutics right on the spot.</itunes:summary>
+      <description><![CDATA[
+        <p>Alex and Dr. Elena Vance explore how synthetic biologists are turning probiotic bacteria into intelligent biological micro-factories capable of sensing gut inflammation and producing targeted therapeutics right on the spot.</p>
+      ]]></description>
+      <enclosure url="https://vipvan-ai.github.io/podcasts/audio/future_human_20261211.mp3" length="4748496" type="audio/mpeg" />
+      <guid isPermaLink="false">future-human-daily-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 07:03:41 +0000</pubDate>
+      <itunes:duration>09:15</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+
 <!-- FUTURE HUMAN DAILY: 20261210 -->
     <item>
       <title>Digital Twins &amp; Simulating Entire Cities</title>
