@@ -3,6 +3,24 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'ep-weekend-sat-20261212',
+            number: 'WEEKEND RECAP',
+            date: 'December 12, 2026',
+            title: 'Saturday Weekend Recap: Mass Timber Skyscrapers and Living Microbes',
+            subtitle: 'Veda and Rami cozy up with weekend coffee to revisit a fascinating week covering cross-laminated timber towers, internet-delivered touch, reusable rocketry, urban digital twins, and programmable gut bacteria.',
+            duration: '09:01',
+            durationSeconds: 541,
+            audioUrl: 'audio/ep-weekend-sat-20261212.mp3',
+            tags: ['Weekend Recap', 'Veda & Rami', 'Saturday Recap'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'Happy Saturday! Welcome to the Future Human Daily Weekend Recap hosted by Veda and Rami.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Veda and Rami cozy up with weekend coffee to revisit a fascinating week covering cross-laminated timber towers, internet-delivered touch, reusable rocketry, urban digital twins, and programmable gut bacteria.</p>
+            `
+        },
+        {
             id: 'fhd-20261211',
             number: 'DECEMBER 11, 2026',
             date: 'December 11, 2026',
