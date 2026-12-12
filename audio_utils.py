@@ -48,11 +48,11 @@ def clean_turn(x, sr=24000, gap_ms=60, max_artifact_ms=250, flat_thresh=0.3):
         else:
             break
 
-    # Stage 2: strip trailing broadband static bursts even when gap < 60ms
+    # Stage 2: strip trailing broadband static bursts in the last 600ms even when gap < 60ms
     # (Gemini 3.8 TTS appends a -6dB static burst 20-30ms after speech ends)
     start_f = runs[0][0]
     tail_end = runs[-1][1]
-    scan_lo = max(start_f, tail_end - 35)
+    scan_lo = max(start_f, tail_end - 60)
     i = tail_end - 1
     while i >= scan_lo:
         if not active[i] or db[i] < (p95 - 12):
