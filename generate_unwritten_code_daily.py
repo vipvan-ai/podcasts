@@ -36,52 +36,7 @@ TTS_MODELS = [
     'gemini-3.1-flash-tts-preview',
 ]
 
-# Audio Processing: Future Human Daily clean_turn & Studio Room Tone
-def clean_turn(x, sr=24000, gap_ms=60, max_artifact_ms=250, flat_thresh=0.3):
-    x = np.asarray(x)
-    if x.dtype == np.int16:
-        x = x.astype(np.float32) / 32768.0
-    x = x.astype(np.float32) - x.mean()
-
-    hp = sosfilt(butter(4, 80, 'hp', fs=sr, output='sos'), x)
-    fl = int(0.010 * sr)
-    n = len(hp) // fl
-    if n == 0: return x
-    fr = hp[:n * fl].reshape(n, fl)
-
-    db = 20 * np.log10(np.sqrt((fr ** 2).mean(1)) + 1e-9)
-    active = db > (np.percentile(db, 95) - 35)
-
-    spec = np.abs(np.fft.rfft(fr * np.hanning(fl), axis=1)) + 1e-9
-    flat = np.exp(np.log(spec).mean(1)) / spec.mean(1)
-
-    runs, s, last = [], None, None
-    gap = gap_ms // 10
-    for i, a in enumerate(active):
-        if a:
-            if s is None: s = i
-            last = i
-        elif s is not None and i - last > gap:
-            runs.append((s, last + 1)); s = None
-    if s is not None: runs.append((s, last + 1))
-    if not runs: return x
-
-    while len(runs) > 1:
-        a, b = runs[-1]
-        if (b - a) * 10 < max_artifact_ms and flat[a:b].mean() > flat_thresh:
-            runs.pop()
-        else:
-            break
-
-    start = max(0, runs[0][0] * fl - int(0.03 * sr))
-    end = min(len(x), runs[-1][1] * fl + int(0.06 * sr))
-    y = x[start:end].copy()
-
-    fi, fo = int(0.008 * sr), int(0.05 * sr)
-    if len(y) > fi + fo:
-        y[:fi] *= np.linspace(0, 1, fi)
-        y[-fo:] *= np.cos(np.linspace(0, np.pi / 2, fo)) ** 2
-    return y
+from audio_utils import clean_turn
 
 def apply_julian_warmth_eq(audio_samples, sample_rate=24000):
     b_highcut, a_highcut = signal.butter(2, 7500 / (sample_rate / 2), btype='low')
