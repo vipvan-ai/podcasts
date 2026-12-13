@@ -646,5 +646,14 @@
     "summary": "Veda and Rami cozy up with weekend coffee to revisit a fascinating week covering cross-laminated timber towers, internet-delivered touch, reusable rocketry, urban digital twins, and programmable gut bacteria.",
     "source": "generated",
     "recorded_at": "2026-12-12T07:01:59"
+  },
+  {
+    "date": "2026-12-13",
+    "kind": "sunday",
+    "topic_id": "sun-ai-math-proofs",
+    "title": "Sunday AI Catchup: AI Mathematicians & Machine-Checked Proofs",
+    "summary": "Veda and Rami explore how language models paired with formal proof assistants are tackling Olympiad-level mathematics, verifying complex research, and reshaping how we prove truth.",
+    "source": "generated",
+    "recorded_at": "2026-12-13T07:11:01"
   }
 ]

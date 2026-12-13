@@ -3,6 +3,24 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'ep-weekend-sun-20261213',
+            number: 'WEEKEND RECAP',
+            date: 'December 13, 2026',
+            title: 'Sunday AI Catchup: AI Mathematicians & Machine-Checked Proofs',
+            subtitle: 'Veda and Rami explore how language models paired with formal proof assistants are tackling Olympiad-level mathematics, verifying complex research, and reshaping how we prove truth.',
+            duration: '10:07',
+            durationSeconds: 607,
+            audioUrl: 'audio/ep-weekend-sun-20261213.mp3',
+            tags: ['Weekend Recap', 'Veda & Rami', 'Sunday Recap'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'Happy Sunday! Welcome to the Future Human Daily Weekend Recap hosted by Veda and Rami.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Veda and Rami explore how language models paired with formal proof assistants are tackling Olympiad-level mathematics, verifying complex research, and reshaping how we prove truth.</p>
+            `
+        },
+        {
             id: 'ep-weekend-sat-20261212',
             number: 'WEEKEND RECAP',
             date: 'December 12, 2026',
