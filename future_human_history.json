@@ -655,5 +655,14 @@
     "summary": "Veda and Rami explore how language models paired with formal proof assistants are tackling Olympiad-level mathematics, verifying complex research, and reshaping how we prove truth.",
     "source": "generated",
     "recorded_at": "2026-12-13T07:11:01"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "weekday",
+    "topic_id": "post-quantum-cryptography",
+    "title": "Post-Quantum Cryptography & the Encryption Deadline",
+    "summary": "Alex and Elena explore the looming threat quantum computers pose to current internet security and the sophisticated lattice-based mathematics being deployed to protect our digital lives.",
+    "source": "generated",
+    "recorded_at": "2026-12-15T07:19:41"
   }
 ]

@@ -3,6 +3,25 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'fhd-20261215',
+            number: 'DECEMBER 15, 2026',
+            date: 'December 15, 2026',
+            title: 'Post-Quantum Cryptography & the Encryption Deadline',
+            subtitle: 'Alex and Elena explore the looming threat quantum computers pose to current internet security and the sophisticated lattice-based mathematics being deployed to protect our digital lives.',
+            duration: '08:57',
+            durationSeconds: 537,
+            audioUrl: 'audio/future_human_20261215.mp3',
+            tags: ['Future Human Daily', 'Alex & Elena', 'Bio-Computing', 'Emerging Tech'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'I am your host Alex Mercer with Dr. Elena Vance, and today is December 15, 2026, and you\'re listening to Future Human Daily.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Alex and Elena explore the looming threat quantum computers pose to current internet security and the sophisticated lattice-based mathematics being deployed to protect our digital lives.</p>
+            `
+        },
+
+        {
             id: 'ep-weekend-sun-20261213',
             number: 'WEEKEND RECAP',
             date: 'December 13, 2026',
