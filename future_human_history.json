@@ -664,5 +664,14 @@
     "summary": "Alex and Elena explore the looming threat quantum computers pose to current internet security and the sophisticated lattice-based mathematics being deployed to protect our digital lives.",
     "source": "generated",
     "recorded_at": "2026-12-15T07:19:41"
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "weekday",
+    "topic_id": "cloud-seeding",
+    "title": "Cloud Seeding, Weather Modification & Hail Prevention",
+    "summary": "Alex Mercer and Dr. Elena Vance explore how cloud seeding and autonomous drones coax rain and snow from storm clouds, how seeding mitigates hail damage, and the environmental and geopolitical questions surrounding weather modification.",
+    "source": "generated",
+    "recorded_at": "2026-12-16T07:01:22"
   }
 ]

@@ -3,6 +3,25 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'fhd-20261216',
+            number: 'DECEMBER 16, 2026',
+            date: 'December 16, 2026',
+            title: 'Cloud Seeding, Weather Modification & Hail Prevention',
+            subtitle: 'Alex Mercer and Dr. Elena Vance explore how cloud seeding and autonomous drones coax rain and snow from storm clouds, how seeding mitigates hail damage, and the environmental and geopolitical questions surrounding weather modification.',
+            duration: '10:16',
+            durationSeconds: 616,
+            audioUrl: 'audio/future_human_20261216.mp3',
+            tags: ['Future Human Daily', 'Alex & Elena', 'Bio-Computing', 'Emerging Tech'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'I am your host Alex Mercer with Dr. Elena Vance, and today is December 16, 2026, and you\'re listening to Future Human Daily.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Alex Mercer and Dr. Elena Vance explore how cloud seeding and autonomous drones coax rain and snow from storm clouds, how seeding mitigates hail damage, and the environmental and geopolitical questions surrounding weather modification.</p>
+            `
+        },
+
+        {
             id: 'fhd-20261215',
             number: 'DECEMBER 15, 2026',
             date: 'December 15, 2026',
