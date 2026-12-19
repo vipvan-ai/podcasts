@@ -3,6 +3,24 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Episode Database ---
     const episodes = [
         {
+            id: 'ep-weekend-sat-20261219',
+            number: 'WEEKEND RECAP',
+            date: 'December 19, 2026',
+            title: 'Saturday Weekend Recap: Post-Quantum Cryptography and Cloud Seeding',
+            subtitle: 'Veda and Rami recap a week of invisible architectures, exploring how lattice-based mathematics is safeguarding digital secrets against future quantum computers and how autonomous drones are seeding clouds to prevent damaging hail.',
+            duration: '09:20',
+            durationSeconds: 560,
+            audioUrl: 'audio/ep-weekend-sat-20261219.mp3',
+            tags: ['Weekend Recap', 'Veda & Rami', 'Saturday Recap'],
+            script: [
+                { time: '0:00', label: '[Intro]', text: 'Happy Saturday! Welcome to the Future Human Daily Weekend Recap hosted by Veda and Rami.' }
+            ],
+            notes: `
+                <h4>Episode Summary:</h4>
+                <p>Veda and Rami recap a week of invisible architectures, exploring how lattice-based mathematics is safeguarding digital secrets against future quantum computers and how autonomous drones are seeding clouds to prevent damaging hail.</p>
+            `
+        },
+        {
             id: 'fhd-20261216',
             number: 'DECEMBER 16, 2026',
             date: 'December 16, 2026',

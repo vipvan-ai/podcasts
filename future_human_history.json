@@ -673,5 +673,14 @@
     "summary": "Alex Mercer and Dr. Elena Vance explore how cloud seeding and autonomous drones coax rain and snow from storm clouds, how seeding mitigates hail damage, and the environmental and geopolitical questions surrounding weather modification.",
     "source": "generated",
     "recorded_at": "2026-12-16T07:01:22"
+  },
+  {
+    "date": "2026-12-19",
+    "kind": "saturday_recap",
+    "topic_id": "saturday-recap-20261219",
+    "title": "Saturday Weekend Recap: Post-Quantum Cryptography and Cloud Seeding",
+    "summary": "Veda and Rami recap a week of invisible architectures, exploring how lattice-based mathematics is safeguarding digital secrets against future quantum computers and how autonomous drones are seeding clouds to prevent damaging hail.",
+    "source": "generated",
+    "recorded_at": "2026-12-19T07:22:26"
   }
 ]

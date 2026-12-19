@@ -25,6 +25,25 @@
     
     <atom:link href="https://vipvan-ai.github.io/podcasts/rss.xml" rel="self" type="application/rss+xml" />
 
+    <!-- WEEKEND RECAP: SATURDAY -->
+    <item>
+      <title>Saturday Weekend Recap: Post-Quantum Cryptography and Cloud Seeding</title>
+      <itunes:title>Saturday Weekend Recap: Post-Quantum Cryptography and Cloud Seeding</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:author>Veda &amp; Rami</itunes:author>
+      <itunes:summary>Veda and Rami recap a week of invisible architectures, exploring how lattice-based mathematics is safeguarding digital secrets against future quantum computers and how autonomous drones are seeding clouds to prevent damaging hail.</itunes:summary>
+      <description><![CDATA[
+        <p>Welcome to the Future Human Daily Weekend Recap hosted by Veda and Rami!</p>
+        <p>Veda and Rami recap a week of invisible architectures, exploring how lattice-based mathematics is safeguarding digital secrets against future quantum computers and how autonomous drones are seeding clouds to prevent damaging hail.</p>
+      ]]></description>
+      <enclosure url="https://vipvan-ai.github.io/podcasts/audio/ep-weekend-sat-20261219.mp3" length="4746840" type="audio/mpeg" />
+      <guid isPermaLink="false">future-human-daily-weekend-sat-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 07:25:06 +0000</pubDate>
+      <itunes:duration>09:20</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+
 <!-- FUTURE HUMAN DAILY: 20261216 -->
     <item>
       <title>Cloud Seeding, Weather Modification &amp; Hail Prevention</title>
@@ -78,25 +97,6 @@
       <guid isPermaLink="false">future-human-daily-weekend-sun-20261213</guid>
       <pubDate>Sun, 13 Dec 2026 07:14:03 +0000</pubDate>
       <itunes:duration>10:07</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-
-
-    <!-- WEEKEND RECAP: SATURDAY -->
-    <item>
-      <title>Saturday Weekend Recap: Mass Timber Skyscrapers and Living Microbes</title>
-      <itunes:title>Saturday Weekend Recap: Mass Timber Skyscrapers and Living Microbes</itunes:title>
-      <itunes:episodeType>bonus</itunes:episodeType>
-      <itunes:author>Veda &amp; Rami</itunes:author>
-      <itunes:summary>Veda and Rami cozy up with weekend coffee to revisit a fascinating week covering cross-laminated timber towers, internet-delivered touch, reusable rocketry, urban digital twins, and programmable gut bacteria.</itunes:summary>
-      <description><![CDATA[
-        <p>Welcome to the Future Human Daily Weekend Recap hosted by Veda and Rami!</p>
-        <p>Veda and Rami cozy up with weekend coffee to revisit a fascinating week covering cross-laminated timber towers, internet-delivered touch, reusable rocketry, urban digital twins, and programmable gut bacteria.</p>
-      ]]></description>
-      <enclosure url="https://vipvan-ai.github.io/podcasts/audio/ep-weekend-sat-20261212.mp3" length="4487568" type="audio/mpeg" />
-      <guid isPermaLink="false">future-human-daily-weekend-sat-20261212</guid>
-      <pubDate>Sat, 12 Dec 2026 07:04:52 +0000</pubDate>
-      <itunes:duration>09:01</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
 
